@@ -34,7 +34,7 @@ Changelog = "https://github.com/brett-fitz/doppel-api/blob/main/CHANGELOG.md"
 [dependency-groups]
 dev = [
     "ruff>=0.15.8",
-    "ty>=0.0.26",
+    "ty>=1.2.0",
 ]
 test = [
     "pytest>=9.0.2",
